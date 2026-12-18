@@ -118,3 +118,8 @@ Notes:
 ## License
 
 Use and modify freely for educational and demonstration purposes. Replace this section with your license of choice if needed.
+
+
+## Scope and limitations
+
+This app is an educational demonstration of a tabular ML inference workflow, not a validated credit scoring system or a tool for determining real loan eligibility. Training data provenance, model validation, fairness, calibration and performance in deployment have not been independently established. Do not enter real applicant data or use outputs for lending decisions. The included serialized model should only be loaded in a trusted, isolated environment.
